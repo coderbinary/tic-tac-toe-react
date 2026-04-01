@@ -83,7 +83,6 @@ export const MainContent = ({formData,fillForm,startGame}) => {
   }
   return (
     <div className='game'>
-      {winner.gotWinner ? <Winner startGame={startGame} fillForm={fillForm} formData={formData} winningPlayer={player.previous} resetBoard={setCellBoard} resetPlayer={setPlayer} resetWinner={setWinner}/> : board.filled === 9 ? <Draw startGame={startGame} fillForm={fillForm} resetBoard={setCellBoard} resetPlayer={setPlayer} resetWinner={setWinner}/> : null}
       <p className='players player-one'>{formData.player1}: {formData.playerChoices["1"]}</p>
       <div className='board'>
         {winner.winnerCells.includes(1) ? <button onClick={()=>click(1)} className="cell winning-cell">{board["1"]}</button> : <button onClick={()=>click(1)} className="cell">{board["1"]}</button>}
@@ -97,6 +96,7 @@ export const MainContent = ({formData,fillForm,startGame}) => {
         {winner.winnerCells.includes(9) ? <button onClick={()=>click(9)} className="cell winning-cell">{board["9"]}</button> : <button onClick={()=>click(9)} className="cell">{board["9"]}</button>}  
       </div>
       <p className='players player-two'>{formData.player2}: {formData.playerChoices["2"]}</p>
+      {winner.gotWinner ? <Winner startGame={startGame} fillForm={fillForm} formData={formData} winningPlayer={player.previous} resetBoard={setCellBoard} resetPlayer={setPlayer} resetWinner={setWinner}/> : board.filled === 9 ? <Draw startGame={startGame} fillForm={fillForm} resetBoard={setCellBoard} resetPlayer={setPlayer} resetWinner={setWinner}/> : null}
     </div>
   );
 }
