@@ -1,0 +1,178 @@
+.app{
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: rgb(128, 128, 128);
+}
+.form-container{
+  flex: 1;
+  font-size: 1.2rem;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-content: center;
+}
+.form-container > form{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1rem;
+  border-radius: 0.5rem;
+  box-shadow: 0px 0px 8px rgb(198, 196, 196);
+  width: 80vw;
+  max-width: 30rem;
+  min-width: calc(fit-content - 2rem);
+  height: 80vw;
+  max-height: 30rem;
+  min-height: fit-content;
+  padding: 2rem;
+}
+.form-container > form > .playerOneName, .form-container > form > .playerTwoName{
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  width: 100%;
+
+}
+.form-container > form > .playerchoice{
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+form input[type="text"]{
+  outline: transparent;
+  border: none;
+  background-color: rgb(242, 242, 242);
+  font-size: 1.2rem;
+  padding: 0.4rem 1rem;
+  border-radius: 0.5rem;
+  color: gray;
+}
+form input[type="radio"]{
+  accent-color: gray;
+}
+form > .btn-group{
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  gap: 1rem;
+}
+.btn-group button{
+  border: none;
+  font-size: 1.2rem;
+  padding: 0.5rem 1rem;
+  color: white;
+  background-color: rgb(169, 164, 164);
+  border-radius: 0.5rem;
+  box-shadow: 4px 4px 8px rgb(198, 196, 196);
+  transition: all 0.4s ease-in-out;
+  cursor: pointer;
+}
+.starter{
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.starter > button{
+  border: none;
+  font-size: 1.5rem;
+  padding: 0.5rem 1rem;
+  color: white;
+  background-color: rgb(108, 108, 108);
+  border-radius: 0.5rem;
+  box-shadow: 4px 4px 8px rgb(198, 196, 196);
+  transition: all 0.4s ease-in-out;
+  cursor: pointer;
+}
+.starter > button:active{
+  transform: translate(4px,4px);
+  box-shadow: none;
+}
+.heading{
+  font-weight: 900;
+  font-size: 2rem;
+  padding: 1rem 0rem;
+}
+.game{
+  flex: 1;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  align-content: center;
+}
+.board{
+  width: 60vw;
+  max-width: 20rem;
+  height: 60vw;
+  max-height: 20rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr 1fr;
+  gap: 0.5rem;
+}
+.board .cell{
+  color: gray;
+  box-shadow: 0px 0px 2px rgb(108, 108, 108);
+  height: 100%;
+  width: 100%;
+  font-size: 3rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10%;
+  transition: all 0.2s ease;
+  border: none;
+
+}
+.winner,.draw{
+  font-size: 1.5rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.winner  button,.draw  button{
+  border: none;
+  font-size: 1.5rem;
+  padding: 0.5rem 1rem;
+  color: white;
+  background-color: rgb(108, 108, 108);
+  border-radius: 0.5rem;
+  box-shadow: 4px 4px 8px rgb(198, 196, 196);
+  transition: all 0.4s ease-in-out;
+  cursor: pointer;
+}
+.winner  button:active,.draw  button:active{
+  transform: translate(4px,4px);
+  box-shadow: none;
+}
+.cell:hover{
+  box-shadow: 0px 0px 8px rgb(108, 108, 108);
+  scale: 1.05;
+}
+.cell:active{
+  scale: 1;
+  box-shadow: none;
+}
+.winner-btns,.draw-btns{
+  display: flex;
+  gap: 1rem;
+  width: 60vw;
+  max-width: 20rem;
+}
+.players{
+  margin-block: 1rem;
+  font-size: 1.5rem;
+}
+.footer{
+  padding: 1rem 0rem;
+}
+.cell.winning-cell{
+  outline: 0.2rem solid gray;
+}
