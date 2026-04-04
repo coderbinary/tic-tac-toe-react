@@ -154,7 +154,7 @@ form > .btn-group{
 }
 .cell:hover{
   box-shadow: 0px 0px 8px rgb(108, 108, 108);
-  scale: 1.05;
+
 }
 .cell:active{
   scale: 1;
